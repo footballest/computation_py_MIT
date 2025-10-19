@@ -1,0 +1,27 @@
+
+# Python bytecode
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environments
+.venv/
+.venv1/
+venv/
+env/
+ENV/
+
+# IDE & editor
+.idea/
+.vscode/
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Course downloads
+resources/tools/*.zip
+
+
